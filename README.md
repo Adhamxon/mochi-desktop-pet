@@ -30,7 +30,9 @@
 | :---: | :---: | :---: |
 | *Mochi Original*, *Bunny*, *Kitty*, *Teddy Bear*, *Fox*, and *Froggy* with adjustable superellipse `model_n`, tint color, size, opacity, and 10+ accessories. | *Smart Dodge* away from cursor during work, *File Drag Chomp* (`hungry_file` -> `approval`), *Scroll Dizzy*, and custom emotion motifs. | Clean Win11-styled settings dialog with **English** (default), **Uzbek**, and **Russian** UI modes, plus Windows startup integration. |
 
-*(Tip: Once you upload your repository to GitHub, you can also add screenshots under `assets/` and link them here using `![Screenshot](assets/preview.png)`.)*
+![Mochi Desktop Pet](assets/preview.jpeg)
+![Mochi Desktop Pet](assets/preview_2.jpeg)
+![Mochi Desktop Pet](assets/preview_3.jpeg)
 
 ---
 
